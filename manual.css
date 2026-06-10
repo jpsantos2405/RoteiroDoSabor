@@ -651,6 +651,39 @@ body {
     visibility: visible;
 }
 
+.community-highlight{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+    margin:20px 0;
+}
+
+.community-highlight div{
+    background:#f5f7ff;
+    border-left:4px solid #1e4ed8;
+    padding:12px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.qr-container{
+    text-align:center;
+    margin:25px 0;
+}
+
+.qr-code{
+    width:220px;
+    max-width:100%;
+    border-radius:12px;
+    padding:10px;
+    background:white;
+    box-shadow:0 4px 15px rgba(0,0,0,.12);
+}
+
+.text-center{
+    text-align:center;
+}
+
 /* ==========================
    RESPONSIVO
 ========================== */

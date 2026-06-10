@@ -28,6 +28,83 @@ function carregarConteudo(modulo) {
 
     const dados = {
 
+comunidade: `
+<div class="card">
+
+    <h1>🤝 Comunidade Roteiro do Sabor</h1>
+
+    <p>
+        A Comunidade Roteiro do Sabor é um espaço criado para conectar
+        empreendedores, produtores de alimentos, gestores, estudantes e
+        profissionais da gastronomia que buscam crescer através da troca
+        de experiências e do aprendizado coletivo.
+    </p>
+
+    <p>
+        Mais do que um grupo, é uma rede de apoio onde você pode compartilhar
+        desafios, encontrar soluções, criar conexões e acompanhar conteúdos
+        que ajudam no desenvolvimento do seu negócio.
+    </p>
+
+    <h3>🎯 O que você encontra na comunidade?</h3>
+
+    <ul>
+        <li>Troca de experiências entre empreendedores.</li>
+        <li>Dicas práticas de gestão gastronômica.</li>
+        <li>Discussões sobre custos e precificação.</li>
+        <li>Networking e parcerias.</li>
+        <li>Conteúdos exclusivos e novidades da plataforma.</li>
+        <li>Suporte colaborativo para desafios do dia a dia.</li>
+    </ul>
+
+    <h3>🚀 Benefícios da Participação</h3>
+
+    <ul>
+        <li>Aprenda com experiências reais.</li>
+        <li>Amplie sua rede de contatos.</li>
+        <li>Descubra oportunidades de negócio.</li>
+        <li>Compartilhe conhecimentos e boas práticas.</li>
+        <li>Fortaleça sua jornada empreendedora.</li>
+    </ul>
+
+    <h3>💡 Para quem é a comunidade?</h3>
+
+    <ul>
+        <li>Restaurantes</li>
+        <li>Lanchonetes</li>
+        <li>Confeitarias</li>
+        <li>Food Trucks</li>
+        <li>Buffets e Eventos</li>
+        <li>Microempreendedores (MEI)</li>
+        <li>Profissionais e estudantes da área</li>
+    </ul>
+
+    <div class="community-highlight">
+        <div>👥 Networking</div>
+        <div>💬 Troca de Experiências</div>
+        <div>📈 Crescimento Colaborativo</div>
+        <div>🚀 Oportunidades de Negócio</div>
+    </div>
+
+    <h3>📲 Entre Agora</h3>
+
+    <p>
+        Escaneie o QR Code abaixo e faça parte da Comunidade Roteiro do Sabor.
+        Conecte-se com outros empreendedores e acelere o crescimento do seu negócio.
+    </p>
+
+    <div class="qr-container">
+        <img src="imagens/qr-code.png"
+             alt="QR Code Comunidade Roteiro do Sabor"
+             class="qr-code">
+    </div>
+
+    <p class="text-center">
+        <strong>Juntos transformamos conhecimento em resultados.</strong>
+    </p>
+
+</div>
+`,
         empreendedorismo: `
 <div class="card">
 
