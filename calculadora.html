@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora - Roteiro do Sabor</title>
+
+    <link rel="stylesheet" href="principal.css">
+    <link rel="stylesheet" href="calculadora.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="imagens/logo.png" alt="Roteiro do Sabor">
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planos.html">Planos</a></li>
+                <li><a href="calculadora.html">Calculadora</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="calc-hero">
+        <h1>Calculadora Inteligente de Eventos</h1>
+        <p>
+            Simule custos, produção, perdas e recursos necessários para seu evento.
+        </p>
+    </section>
+
+    <section class="calc-container">
+
+        <div class="card-calc">
+
+            <h2>Dados do Evento</h2>
+
+            <div class="campo">
+                <label>Nome do Evento</label>
+                <input type="text" value="EXPOPIB 2026">
+            </div>
+
+            <div class="campo">
+                <label>Duração do Evento (horas)</label>
+                <input type="number" value="8">
+            </div>
+
+            <div class="campo">
+                <label>Margem de Segurança (%)</label>
+                <input type="number" value="10">
+            </div>
+
+        </div>
+
+        <div class="card-calc">
+
+            <h2>Produto</h2>
+
+            <div class="campo">
+                <label>Nome</label>
+                <input type="text" value="Espetinho">
+            </div>
+
+            <div class="campo">
+                <label>Tempo Produção (min)</label>
+                <input type="number" value="2">
+            </div>
+
+            <div class="campo">
+                <label>Quantidade Desejada</label>
+                <input type="number" value="500">
+            </div>
+
+        </div>
+
+        <div class="card-calc">
+
+            <h2>Ingredientes</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ingrediente</th>
+                        <th>Uso</th>
+                        <th>Custo</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Carne</td>
+                        <td>120g</td>
+                        <td>R$ 4,20</td>
+                    </tr>
+
+                    <tr>
+                        <td>Palito</td>
+                        <td>1 un</td>
+                        <td>R$ 0,10</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tempero</td>
+                        <td>5g</td>
+                        <td>R$ 0,30</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </div>
+
+    </section>
+
+    <section class="resultados">
+
+        <h2>Resultado da Simulação</h2>
+
+        <div class="cards-result">
+
+            <div class="resultado-card">
+                <span>Custo Unitário</span>
+                <h3>R$ 4,60</h3>
+            </div>
+
+            <div class="resultado-card">
+                <span>Custo Total</span>
+                <h3>R$ 2.300,00</h3>
+            </div>
+
+            <div class="resultado-card">
+                <span>Produção Máxima</span>
+                <h3>264 unidades</h3>
+            </div>
+
+            <div class="resultado-card">
+                <span>Tempo Necessário</span>
+                <h3>16h 40min</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="recursos">
+
+        <h2>Recursos Necessários (+10%)</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Carne</h3>
+                <p>66 kg</p>
+            </div>
+
+            <div class="card">
+                <h3>Palitos</h3>
+                <p>550 unidades</p>
+            </div>
+
+            <div class="card">
+                <h3>Tempero</h3>
+                <p>2,75 kg</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="perdas">
+
+        <h2>Perdas Registradas</h2>
+
+        <div class="cards-result">
+
+            <div class="resultado-card">
+                <span>Unidades Perdidas</span>
+                <h3>15</h3>
+            </div>
+
+            <div class="resultado-card">
+                <span>Valor Perdido</span>
+                <h3>R$ 69,00</h3>
+            </div>
+
+            <div class="resultado-card">
+                <span>Lucro Previsto</span>
+                <h3>R$ 2.700,00</h3>
+            </div>
+
+            <div class="resultado-card">
+                <span>Lucro Real</span>
+                <h3>R$ 2.631,00</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>Planejamento gera resultado.</h3>
+        <p>Roteiro do Sabor © 2026</p>
+    </footer>
+
+</body>
+
+</html>

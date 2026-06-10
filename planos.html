@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planos | Roteiro do Sabor</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#0f172a;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    /* padding:60px 20px 30px; */
+}
+
+header h1{
+    font-size:38px;
+    font-weight:800;
+    color:#1d4ed8;
+}
+
+header p{
+    margin-top:10px;
+    color:#64748b;
+    max-width:700px;
+    margin-inline:auto;
+    line-height:1.6;
+}
+
+/* PLANOS */
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    padding:40px 8%;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:18px;
+    padding:28px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+    position:relative;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h2{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:30px;
+    font-weight:800;
+    color:#1d4ed8;
+    margin:10px 0 15px;
+}
+
+.card ul{
+    list-style:none;
+    margin-top:15px;
+}
+
+.card ul li{
+    padding:10px 0;
+    border-bottom:1px solid #e2e8f0;
+    color:#475569;
+    font-size:14px;
+}
+
+/* BOTÃO */
+.btn{
+    display:block;
+    text-align:center;
+    margin-top:20px;
+    padding:12px;
+    border-radius:12px;
+    background:#1d4ed8;
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#2563eb;
+}
+
+/* DESTAQUE */
+.popular{
+    border:2px solid #1d4ed8;
+    transform:scale(1.03);
+}
+
+.tag{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:#1d4ed8;
+    color:white;
+    padding:5px 10px;
+    font-size:12px;
+    border-radius:999px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Todos os títulos ganham a fonte Plus Jakarta Sans, que é mais robusta e elegante */
+nav h2, .hero-text h1, section h2, .card h3, .manual-item h3, footer h3 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+}
+
+nav h2{
+    color:#1d4ed8;
+    transition: transform 0.3s ease;
+}
+
+nav h2:hover {
+    transform: scale(1.05);
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:600;
+    position: relative;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #2563eb;
+    transition: width 0.3s ease;
+}
+
+nav a:hover{
+    color: #2563eb;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.logo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:5px;
+}
+
+.logo img{
+    max-width:130px;
+    width:100%;
+    height:auto;
+    object-fit:contain;
+}
+
+
+/* RESPONSIVO */
+@media(max-width:768px){
+    header h1{
+        font-size:28px;
+    }
+
+    .popular{
+        transform:none;
+    }
+    nav{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+}
+
+@media (max-width: 480px){
+
+    nav{
+        padding:15px;
+    }
+
+    .logo img{
+        max-width:90px;
+    }
+
+    nav ul{
+        gap:10px;
+    }
+
+    nav a{
+        font-size:0.85rem;
+    }
+}
+
+@media (max-width: 1024px){
+
+    nav{
+        padding:20px 5%;
+    }
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#94a3b8;
+    font-size:13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+            <div class="logo">
+                <img src="imagens/logo.png" alt="Roteiro do Sabor">
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planos.html">Planos</a></li>
+                <li><a href="calculadora.html">Calculadora</a></li>
+            </ul>
+        </nav>
+
+    <h1>Nossos Planos</h1>
+    <p>
+        Escolha o plano ideal para sua jornada gastronômica. Ferramentas de gestão,
+        controle financeiro e suporte para eventos de todos os níveis.
+    </p>
+</header>
+
+<section class="container">
+
+    <!-- FREE -->
+    <div class="card">
+        <h2>Gratuito</h2>
+        <div class="price">R$ 0</div>
+
+        <p>Ideal para começar e aprender os fundamentos da gestão gastronômica.</p>
+
+        <ul>
+            <li>Acesso a todo conteúdo escrito do site</li>
+            <li>Conteúdos visuais e aulas</li>
+            <li>Presença de anúncios</li>
+            <li>Acesso básico aos módulos</li>
+        </ul>
+
+        <a class="btn" href="#">Começar grátis</a>
+    </div>
+
+    <!-- PRO -->
+    <div class="card popular">
+        <div class="tag">Mais escolhido</div>
+
+        <h2>Pro</h2>
+        <div class="price">R$ 49,90/mês</div>
+
+        <p>Para quem quer controle real de lucros, custos e eventos.</p>
+
+        <ul>
+            <li>Tudo do plano gratuito</li>
+            <li>Sem anúncios</li>
+            <li>Calculadora de consumo, lucro e perdas</li>
+            <li>Até 3 eventos cadastrados</li>
+            <li>Até 3 itens por evento</li>
+        </ul>
+
+        <a class="btn" href="#">Assinar Pro</a>
+    </div>
+
+    <!-- BLASTER -->
+    <div class="card">
+        <h2>Blaster</h2>
+        <div class="price">R$ 109,90/mês</div>
+
+        <p>Plano completo para operação profissional e escalável.</p>
+
+        <ul>
+            <li>Tudo do plano Pro</li>
+            <li>Eventos ilimitados</li>
+            <li>Itens ilimitados por evento</li>
+            <li>Relatórios avançados</li>
+            <li>Consultoria presencial personalizada</li>
+        </ul>
+
+        <a class="btn" href="#">Virar Blaster</a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Roteiro do Sabor — Todos os direitos reservados
+</footer>
+
+</body>
+</html>

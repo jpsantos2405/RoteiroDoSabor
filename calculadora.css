@@ -1,0 +1,97 @@
+.calc-hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.calc-hero h1{
+    color:#1e40af;
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.calc-hero p{
+    max-width:700px;
+    margin:auto;
+}
+
+.calc-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+    padding:40px 8%;
+}
+
+.card-calc{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.card-calc h2{
+    color:#2563eb;
+    margin-bottom:25px;
+}
+
+.campo{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:20px;
+}
+
+.campo label{
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.campo input{
+    padding:12px;
+    border:1px solid #dbeafe;
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.resultados,
+.recursos,
+.perdas{
+    padding:70px 8%;
+}
+
+.cards-result{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.resultado-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.resultado-card span{
+    color:#64748b;
+}
+
+.resultado-card h3{
+    color:#1e40af;
+    margin-top:10px;
+    font-size:1.8rem;
+}

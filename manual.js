@@ -17,6 +17,13 @@ document.querySelectorAll(".accordion").forEach(btn => {
 
 function carregarConteudo(modulo) {
 
+    if(window.innerWidth < 900){
+
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+
+}
+
     const conteudo = document.getElementById("conteudo");
 
     const dados = {
@@ -1111,3 +1118,16 @@ gestaoCrises: `
 
     conteudo.innerHTML = dados[modulo];
 }
+
+console.log("JS carregado");
+
+const menuToggle = document.getElementById("menuToggle");
+const sidebar = document.querySelector(".sidebar");
+
+console.log(menuToggle);
+console.log(sidebar);
+
+menuToggle.addEventListener("click", () => {
+    console.log("CLICOU");
+    sidebar.classList.toggle("active");
+});
