@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Roteiro do Sabor | Gestão Gastronômica</title>
+
+    <meta name="description"
+        content="Manual profissional para gestão, segurança alimentar, operação de cozinha e eventos gastronômicos.">
+
+    <link rel="shortcut icon" href="imagens/logo.png" type="image/x-icon">
+
+    <!-- Fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="manual.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <!-- Logo -->
+        <div class="logo">
+            <img src="imagens/logo.png" alt="Logo Roteiro do Sabor">
+        </div>
+
+        <!-- Menu -->
+        <div class="menu-group">
+
+            <button class="accordion">
+                📊 Estratégia e Gestão
+            </button>
+
+            <div class="panel">
+                <a onclick="carregarConteudo('empreendedorismo')">
+                    1.1 Empreendedorismo
+                </a>
+
+                <a onclick="carregarConteudo('financeiro')">
+                    1.2 Gestão Financeira
+                </a>
+
+                <a onclick="carregarConteudo('equipe')">
+                    1.3 Gestão de Equipe
+                </a>
+            </div>
+
+            <button class="accordion">
+                🛡️ Qualidade e Segurança
+            </button>
+
+            <div class="panel">
+                <a onclick="carregarConteudo('anvisa')">
+                    2.1 ANVISA
+                </a>
+
+                <a onclick="carregarConteudo('bpf')">
+                    2.2 BPF
+                </a>
+
+                <a onclick="carregarConteudo('manipulacao')">
+                    2.3 Manipulação
+                </a>
+            </div>
+
+            <button class="accordion">
+                🍳 Operação e Estoque
+            </button>
+
+            <div class="panel">
+                <a onclick="carregarConteudo('armazenamento')">
+                    3.1 Armazenamento
+                </a>
+
+                <a onclick="carregarConteudo('layout')">
+                    3.2 Layout de Cozinha
+                </a>
+
+                <a onclick="carregarConteudo('estoque')">
+                    3.3 Gestão de Estoque
+                </a>
+
+                <a onclick="carregarConteudo('padronizacao')">
+                    3.4 Padronização
+                </a>
+            </div>
+
+            <button class="accordion">
+                🎪 Eventos e Alto Volume
+            </button>
+
+            <div class="panel">
+                <a onclick="carregarConteudo('planejamento')">
+                    4.1 Planejamento
+                </a>
+
+                <a onclick="carregarConteudo('engenhariaCardapio')">
+                    4.2 Engenharia de Cardápio
+                </a>
+
+                <a onclick="carregarConteudo('operacaoPico')">
+                    4.3 Operação em Pico
+                </a>
+
+                <a onclick="carregarConteudo('segurancaCampo')">
+                    4.4 Segurança em Campo
+                </a>
+
+                <a onclick="carregarConteudo('gestaoCrises')">
+                    4.5 Gestão de Crises
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Rodapé -->
+        <div class="sidebar-footer">
+            <small>
+                © 2026 Roteiro do Sabor
+            </small>
+        </div>
+
+    </aside>
+
+    <main class="content">
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <span class="badge">
+                Plataforma Profissional
+            </span>
+
+            <h1>
+                Roteiro do Sabor
+            </h1>
+
+            <p>
+                Manual completo para gestão gastronômica,
+                segurança alimentar, operação de cozinha,
+                estoque, eventos e crescimento empresarial.
+            </p>
+
+        </section>
+
+        <!-- Conteúdo Dinâmico -->
+        <section id="conteudo">
+
+            <section class="dashboard">
+
+                <div class="info-card">
+                    <h3>📚 Módulos</h3>
+                    <span>21</span>
+                </div>
+
+                <div class="info-card">
+                    <h3>🎥 Vídeos</h3>
+                    <span>50+</span>
+                </div>
+
+                <div class="info-card">
+                    <h3>📋 Checklists</h3>
+                    <span>30+</span>
+                </div>
+
+                <div class="info-card">
+                    <h3>🍔 Cases Reais</h3>
+                    <span>10+</span>
+                </div>
+
+            </section>
+
+            <div class="card">
+
+                <h1>Bem-vindo ao Roteiro do Sabor</h1>
+
+                <p>
+                    Selecione um módulo no menu lateral para iniciar seus estudos.
+                </p>
+
+                <p>
+                    Aqui você encontrará conteúdos sobre gestão,
+                    padronização, segurança alimentar,
+                    estoque, eventos e escalabilidade operacional.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="manual.js"></script>
+
+</body>
+
+</html>
